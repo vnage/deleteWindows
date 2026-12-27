@@ -1,4 +1,4 @@
-import rmtree
+import os
 
 choice = int(input("1 - delete system, 2 - exit"))
 
