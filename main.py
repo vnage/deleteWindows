@@ -6,3 +6,4 @@ if choice == 1:
     rmtree.shutil("C/Windows/System32")
 else:
     exit()
+#не работает
